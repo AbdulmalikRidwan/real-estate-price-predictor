@@ -22,7 +22,7 @@ Predicts house prices based on square footage using linear regression.
 - Matplotlib
 
 ## Visualization
-![Price vs Size Scatter Plot](plot.png)
+![Price vs Size Scatter Plot](./plot.png)
 
 ## Author
 [Abdulmalik Ridwan]
