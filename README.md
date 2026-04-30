@@ -22,4 +22,4 @@ Predicts house prices based on square footage using linear regression.
 - Matplotlib
 
 ## Author
-[Your Name]
+[Abdulmalik Ridwan]
